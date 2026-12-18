@@ -4,6 +4,8 @@ Predicting which customer-support interactions end with a **dissatisfied custome
 
 **Project type:** EDA + Classification · **Contribution:** Individual · **Author:** Karissa Berti Khonglam
 
+**Video Link:** [https://youtu.be/25s_QAGqGTc]
+
 ---
 
 ## Problem statement
